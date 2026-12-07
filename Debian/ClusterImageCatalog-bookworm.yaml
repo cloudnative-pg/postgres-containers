@@ -6,17 +6,17 @@ metadata:
     images.cnpg.io/family: postgresql
     images.cnpg.io/type: system
     images.cnpg.io/os: bookworm
-    images.cnpg.io/date: '20261130'
+    images.cnpg.io/date: '20261207'
     images.cnpg.io/publisher: cnpg.io
 spec:
   images:
     - major: 15
-      image: ghcr.io/cloudnative-pg/postgresql:15.20-202611300810-system-bookworm@sha256:e6b2a73d4e42588b624ebdc804d91dc3d03f837c77673c91f07bae368867f5b2
+      image: ghcr.io/cloudnative-pg/postgresql:15.20-202612070809-system-bookworm@sha256:85c26d68de0bdb74742a9647a813f8827ec979573b87c1a545cdf8459fba4518
     - major: 16
-      image: ghcr.io/cloudnative-pg/postgresql:16.16-202611300810-system-bookworm@sha256:744109269d57d383f2612d85a7e4276856254a23310a43e64513c6376a6cd08c
+      image: ghcr.io/cloudnative-pg/postgresql:16.16-202612070809-system-bookworm@sha256:d9cedc8be0f89c347b0a5d37c10b42de750e0bb91b57b5264651bf75f65af487
     - major: 17
-      image: ghcr.io/cloudnative-pg/postgresql:17.12-202611300810-system-bookworm@sha256:627c06aa84ac3ec84c32b5d83c252e406bfdbdb98ae3b7b8f19da5a671af6d79
+      image: ghcr.io/cloudnative-pg/postgresql:17.12-202612070809-system-bookworm@sha256:120ee288bfbcf8811217e30541af28f9433eb61b1e2840e9c01e9c2da5650427
     - major: 18
-      image: ghcr.io/cloudnative-pg/postgresql:18.7-202611300810-system-bookworm@sha256:d825d5e01fb77bb25219f5273b569bdd6011b4268d6aa7af1dd8dce25228cf45
+      image: ghcr.io/cloudnative-pg/postgresql:18.7-202612070809-system-bookworm@sha256:d59de8a3f5f43696fe47faf38162e2fdbe5af231da8c43385d4b8b659763d654
     - major: 19
-      image: ghcr.io/cloudnative-pg/postgresql:19.0-202611300810-system-bookworm@sha256:1fce13cd63c3a8fe182ba8c61afec0ece18e9d946a00e7fa4011370be0f0349a
+      image: ghcr.io/cloudnative-pg/postgresql:19.0-202612070809-system-bookworm@sha256:ede8435b5a51fd00f8cdef55212a656c33835b0b6f5dc85c91e57c1a78243e4a
