@@ -19,6 +19,8 @@ RUN apt-get update && \
       libsasl2-modules libldap-common \
       -o Dpkg::::="--force-confdef" -o Dpkg::::="--force-confold" "postgresql-${PG_MAJOR}=${PG_VERSION}*" && \
     apt-get purge -y --auto-remove -o APT::AutoRemove::RecommendsImportant=false && \
+    rm -f /etc/ssl/private/ssl-cert-snakeoil.key /etc/ssl/certs/ssl-cert-snakeoil.pem && \
+    find /etc/ssl/certs -xtype l -delete && \
     rm -rf /var/lib/apt/lists/* /var/cache/* /var/log/*
 
 RUN usermod -u 26 postgres
